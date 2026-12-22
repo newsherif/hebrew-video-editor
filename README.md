@@ -40,6 +40,6 @@ git clone https://github.com/newsherif/hebrew-video-editor ~/.claude/skills/hebr
 
 - נבדק על Windows. על Mac עדיין לא נבדק.
 - הסרטונים נשארים על המחשב. קלוד קורא את התמלול ופריימים מהסרטון.
-- הפונטים Rubik ו-Frank Ruhl Libre כלולים ברישיון OFL.
+- הקוד וההנחיות ברישיון [MIT](LICENSE): מותר להשתמש, לשנות ולהפיץ, גם באופן מסחרי. הפונטים Rubik ו-Frank Ruhl Libre ברישיון OFL.
 
 </div>
